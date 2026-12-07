@@ -1,5 +1,7 @@
 # 物料历史价格库 · 前端演示版
 
+> 同系列项目：**物料历史价格库** · [数据审核校验台](https://github.com/paopaogongfang-lab/price-audit-console)
+
 ![界面预览](assets/screenshot.png)
 
 一个**纯静态、零依赖（除 CDN 的 SheetJS）、数据不出本机**的物料价格台账查询工具。
