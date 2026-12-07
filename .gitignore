@@ -1,0 +1,28 @@
+# ===== 真实业务数据：绝对不要提交 =====
+materials_data_real.js
+materials_data_*.js
+物料历史价格台账*.xlsx
+投标库*.xlsx
+项目统计表-*.xls
+*.xlsx
+*.xls
+*.xlsm
+*.zip
+
+# ===== 历史备份快照 =====
+*_备份_*
+*_backup_*
+*暂存*
+*损坏状态*
+*.json
+
+# ===== 系统与编辑器 =====
+.DS_Store
+Thumbs.db
+desktop.ini
+node_modules/
+.venv*/
+__pycache__/
+*.pyc
+.vscode/
+.idea/
